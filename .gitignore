@@ -1,0 +1,5 @@
+src/Cecs475.BoardGames.Chess.AvaloniaView/Resources/*.png
+bin/
+obj/
+*.dll
+*.pdb
